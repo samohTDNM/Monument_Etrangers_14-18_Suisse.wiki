@@ -1,6 +1,6 @@
 * Personne
 
-L'entité personne constitue l'unité d'analyse prosopographique. Elle correspond à une correspondance établie et regroupe les informations standardisés relatives aux soldats commémorés (voir catalogue des informations). Les données concernant la résidence en Suisse sont accompagnées d’un champ indiquant leur source, afin de distinguer clairement les données établies des éléments documentaires qui les fondent.
+L'entité personne constitue l'unité d'analyse prosopographique. Elle se rapporte à une correspondance établie et regroupe les informations standardisés relatives aux soldats commémorés (voir catalogue des informations). Les données concernant la résidence en Suisse sont accompagnées d’un champ indiquant leur source, afin de distinguer clairement les données établies des éléments documentaires qui les fondent.
 
 
 * Inscription
