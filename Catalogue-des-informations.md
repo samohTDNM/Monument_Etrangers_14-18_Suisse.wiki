@@ -23,3 +23,12 @@ Essentiellement, les informations collectées dans les bases se déclinent selon
 Avant tout, les monuments en Suisse confirment une résidence - même très brève - d'un soldat. Selon les cas, nous pouvons donc en retirer un lieu de résidence en Suisse, qui peut être très précis (commune) ou plus général (canton).
 
 * Lieu de résidence en Suisse
+
+
+Finalement, les registres de matricule, en plus de confirmer avec confiance que la bonne correspondance a été établie, permettent de **potentiellement** ajouter les informations suivantes aux soldats français, l'ensemble le plus important du sujet:
+
+* Domicile des parents
+* Domicile légal
+* Domiciles en Suisse
+* Profession
+* Date d'arrivée au corps
