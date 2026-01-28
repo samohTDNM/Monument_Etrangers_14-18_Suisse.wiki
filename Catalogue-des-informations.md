@@ -1,0 +1,7 @@
+A chaque nom correspond une personne, une vie perdue lors de la Première Guerre mondiale.
+
+Après l'établissement du corpus de monuments, la deuxième étape consiste donc établir des correspondances entres les inscriptions et les soldats tombés, référencés dans les différentes bases de données en ligne. 
+
+Pour les soldats italiens, les informations sont retirés de Albo dei Caduti Italiani della Grande Guerra (https://www.cadutigrandeguerra.it/), dont les informations sont issues de la reproduction intégrale du Livre d'or des soldats italiens tombés au combat pendant la Guerre nationale (1915-1918), publié par le ministère de la Guerre et composé de 28 volumes.
+
+Pour les soldats français et volontaires suisses de la Légion étrangère, les informations sont retirés de Mémoire des Hommes, le portail culturel du ministère des Armées, mettant à disposition les archives militaires française. Nous y retrouvons les fiches individuelles de soldats “Morts pour la France”. De plus, des informations complémentaires sont aux fiches sont consultables grâce aux registres de matricules des différents départements, mais ce uniquement pour les soldats français. 
