@@ -1,6 +1,6 @@
 # Problématique
 
-#Questions de recherche
+# Questions de recherche
 
 * Quels sont les profils sociaux et géographiques des soldats étrangers commémorés en Suisse, et dans quelle mesure correspondent-ils ou divergent-ils des analyses quantitatives portant sur l’ensemble des armées auxquelles ils appartiennent ?
 
