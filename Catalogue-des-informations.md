@@ -7,7 +7,7 @@ Pour les soldats italiens, les informations sont retirés de Albo dei Caduti Ita
 Pour les soldats français et volontaires suisses de la Légion étrangère, les informations sont retirés de Mémoire des Hommes (https://www.memoiredeshommes.defense.gouv.fr/), le portail culturel du ministère des Armées, mettant à disposition les archives militaires française. Nous y retrouvons les fiches individuelles de soldats “Morts pour la France”. De plus, des informations complémentaires aux fiches sont consultables grâce aux registres de matricules des différents départements, mais ce uniquement pour les soldats français. 
 
 
-Essentiellement, les informations collectées se déclinent selon ces champs:
+Essentiellement, les informations collectées dans les bases se déclinent selon ces champs:
 
 * Nom de famille
 * Prénoms
@@ -20,3 +20,4 @@ Essentiellement, les informations collectées se déclinent selon ces champs:
 * Lieu de mort
 * Cause de la mort
 
+Avant tout, les monuments en Suisse confirment une résidence - même très brève - d'un soldat. Selon les cas, nous pouvons donc en retirer un lieu de résidence en Suisse, qui peut être très précis (commune) ou plus général (canton)
