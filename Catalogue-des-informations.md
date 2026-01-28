@@ -34,4 +34,4 @@ Finalement, les registres de matricules, en plus de confirmer de manière fiable
 * Date d'arrivée au corps
 
 
-À l’heure actuelle, l’estimation du nombre de correspondances est de 400 soldats italiens, 300 volontaires suisses, 200 allemands et 1 500 français.
+À l’heure actuelle, l’estimation du nombre de correspondances est de 400 soldats italiens (pour 1000 inscriptions), 300 volontaires suisses, 200 allemands et 1 500 français.
