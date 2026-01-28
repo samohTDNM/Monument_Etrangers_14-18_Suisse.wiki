@@ -32,3 +32,6 @@ Finalement, les registres de matricules, en plus de confirmer de manière fiable
 * Domiciles en Suisse
 * Profession
 * Date d'arrivée au corps
+
+
+A l'heure actuelle, l'estimation est de finir avec environ 400 soldats italiens, 300 volontaires suisses, 200 allemands et 1500 français. 
