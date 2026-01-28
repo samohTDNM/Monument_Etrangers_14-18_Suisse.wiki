@@ -1,6 +1,6 @@
-A chaque nom correspond une personne, une vie perdue lors de la Première Guerre mondiale.
+Chaque nom inscrit constitue une unité d’analyse correspondant à un soldat décédé au cours de la Première Guerre mondiale.
 
-Après l'établissement du corpus de monuments, la deuxième étape consiste donc à établir des correspondances entre les inscriptions et les soldats tombés, référencés dans les différentes bases de données en ligne. 
+Après l'établissement du corpus de monuments, la deuxième étape consiste donc à établir des correspondances entre les inscriptions et les soldats morts, référencés dans les différentes bases de données en ligne. Il convient de noter que les bases ne sont pas complètes et que ce n'est pas parce qu'un nom ne ressort pas dans l'une d'elle, que le soldat n'a pas réellement existé.
 
 Pour les soldats italiens, les informations sont retirés de l'Albo dei Caduti Italiani della Grande Guerra (https://www.cadutigrandeguerra.it/), dont les informations sont issues de la reproduction intégrale du Livre d'or des soldats italiens tombés au combat pendant la "guerre nationale" (1915-1918), publié par le ministère de la Guerre et composé de 28 volumes.
 
@@ -34,4 +34,4 @@ Finalement, les registres de matricules, en plus de confirmer de manière fiable
 * Date d'arrivée au corps
 
 
-À l’heure actuelle, l’estimation est de finir avec environ 400 soldats italiens, 300 volontaires suisses, 200 allemands et 1 500 français.
+À l’heure actuelle, l’estimation du nombre de correspondances est de 400 soldats italiens, 300 volontaires suisses, 200 allemands et 1 500 français.
