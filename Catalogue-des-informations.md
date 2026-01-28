@@ -20,4 +20,6 @@ Essentiellement, les informations collectées dans les bases se déclinent selon
 * Lieu de mort
 * Cause de la mort
 
-Avant tout, les monuments en Suisse confirment une résidence - même très brève - d'un soldat. Selon les cas, nous pouvons donc en retirer un lieu de résidence en Suisse, qui peut être très précis (commune) ou plus général (canton)
+Avant tout, les monuments en Suisse confirment une résidence - même très brève - d'un soldat. Selon les cas, nous pouvons donc en retirer un lieu de résidence en Suisse, qui peut être très précis (commune) ou plus général (canton).
+
+* Lieu de résidence
