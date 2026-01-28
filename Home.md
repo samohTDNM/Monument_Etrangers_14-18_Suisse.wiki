@@ -23,6 +23,6 @@ Il ne s'agit pas de photos professionnelles, l'objectif était avant tout de s'a
 
 [Catalogue des informations]
 
-[Questionnements et problématiques] (https://github.com/samohTDNM/Monument_Etrangers_14-18_Suisse/wiki/Probl%C3%A9matique--et-questionnements)
+[Questionnements et problématiques](https://github.com/samohTDNM/Monument_Etrangers_14-18_Suisse/wiki/Probl%C3%A9matique--et-questionnements)
 
 
