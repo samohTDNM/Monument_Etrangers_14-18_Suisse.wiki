@@ -13,7 +13,7 @@ La présente étude prévoit une approche quantitative au phénomène, afin de d
 Les recherches de terrain et dans la presse de l'époque ont permis d'établir un corpus de 54 monuments, mentionnant plus de 3000 noms. 
 Il est tout à fait envisageable que quelques petits monuments, qui n'ont pas fait l'objet d'inaugurations annoncées dans la presse, aient été oubliés. De plus, ayant été inaugurés il y a maintenant plus de 100 ans, certains monuments ont malheureusement été perdus. 
 
-Une galerie photo des monuments photographiés se trouve sur :
+Une galerie photo des monuments photographiés se trouve sur : https://github.com/samohTDNM/Galerie_photo--Monuments_Etrangers_en_Suisse
 
 Il ne s'agit pas de photos professionnelles, l'objectif était avant tout de s'assurer d'une bonne lisibilité des inscriptions mentionnées.
 
