@@ -4,7 +4,7 @@ Après l'établissement du corpus de monuments, la deuxième étape consiste don
 
 Pour les soldats italiens, les informations sont retirés de l'Albo dei Caduti Italiani della Grande Guerra (https://www.cadutigrandeguerra.it/), dont les informations sont issues de la reproduction intégrale du Livre d'or des soldats italiens tombés au combat pendant la "guerre nationale" (1915-1918), publié par le ministère de la Guerre et composé de 28 volumes.
 
-Pour les soldats français et volontaires suisses de la Légion étrangère, les informations sont retirées de Mémoire des Hommes (https://www.memoiredeshommes.defense.gouv.fr/), le portail culturel du ministère des Armées, mettant à disposition les archives militaires françaises. Nous y retrouvons les fiches individuelles de soldats “Morts pour la France”. De plus, des informations complémentaires aux fiches sont consultables grâce aux registres de matricules des différents départements, mais uniquement pour les soldats français. 
+Pour les soldats français et volontaires suisses de la Légion étrangère, les informations sont retirées de Mémoire des Hommes (https://www.memoiredeshommes.defense.gouv.fr/), le portail culturel du ministère des Armées, mettant à disposition les archives militaires françaises. Nous y retrouvons les fiches individuelles de soldats “Morts pour la France”. De plus, des informations complémentaires aux fiches sont consultables grâce aux registres de matricule des différents départements, mais uniquement pour les soldats français. 
 
 
 Essentiellement, les informations collectées dans les bases se déclinent selon ces champs :
@@ -25,7 +25,7 @@ Avant tout, les monuments en Suisse confirment une résidence - même très brè
 * Lieu de résidence en Suisse
 
 
-Finalement, les registres de matricule, en plus de confirmer avec confiance que la bonne correspondance a été établie, permettent de **potentiellement** ajouter les informations suivantes aux soldats français, l'ensemble le plus important du sujet:
+Finalement, les registres de matricules, en plus de confirmer de manière fiable que la correspondance établie est correcte, permettent d’ajouter les informations suivantes pour les soldats français, qui constituent l’ensemble le plus important du corpus :
 
 * Domicile des parents
 * Domicile légal
