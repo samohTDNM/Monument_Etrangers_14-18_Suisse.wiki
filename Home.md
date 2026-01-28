@@ -7,7 +7,7 @@ Néanmoins, un fait moins connu et presque entièrement délaissé par l'histori
 
 Ces colonies, souvent structurées autour de sociétés d'assistance mutuelle afin de pallier tant que possible à l'indigence de leurs compatriotes, ont subi le départ de leurs pères, maris, frères et fils lors des mobilisations de 1914 et 1915. 
 
-Dès la fin du conflit, la mémoire de ces anciens résidents suisses, tombés dans les grands champs de bataille d'Europe, se retrouve inscrite sur une multitude de monuments érigés par les différentes sociétés étrangères.
+Dès la fin du conflit, la mémoire de ces anciens résidents suisses, tombés sur les grands champs de bataille d'Europe, se retrouve inscrite sur une multitude de monuments érigés par les différentes sociétés étrangères.
 
 La présente étude prévoit une approche quantitative au phénomène, afin de documenter son étendue ainsi que ses particularités.
 Les recherches de terrain et dans la presse de l'époque ont permis d'établir un corpus de 54 monuments, mentionnant plus de 3000 noms. 
