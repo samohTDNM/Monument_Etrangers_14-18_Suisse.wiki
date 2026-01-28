@@ -10,7 +10,7 @@ L'entité inscription constitue la position centrale du modèle puisque reliée 
 
 * Monument
 
-L'entité monument constitue en quelque sorte la source matérielle du travail. Elle comprend notamment le type de monument ainsi que son emplacement précis. Un monument peut avoir plusieurs inscriptions ou même aucune. 
+L'entité monument constitue en quelque sorte la source matérielle physique du travail. Elle comprend notamment le type de monument ainsi que son emplacement précis. Un monument peut avoir plusieurs inscriptions ou même aucune. 
 
 
 * Evenement et evenement_source
