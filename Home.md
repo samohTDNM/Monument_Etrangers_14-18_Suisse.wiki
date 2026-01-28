@@ -13,5 +13,12 @@ La présente étude prévoit une approche quantitative au phénomène, afin de d
 Les recherches de terrain et dans la presse de l'époque ont permis d'établir un corpus de 54 monuments, mentionnant plus de 3000 noms. 
 Il est tout à fait envisageable que quelques petits monuments, qui n'ont pas fait l'objet d'inaugurations annoncées dans la presse, aient été oubliés. De plus, ayant été inaugurés il y a maintenant plus de 100 ans, certains monuments ont malheureusement été perdus. 
 
+# **Tables des matières**
+
+[Modèle conceptuel et commentaires]
+
+[Catalogue des informations]
+
+[Questionnements et problématiques]
 
 
