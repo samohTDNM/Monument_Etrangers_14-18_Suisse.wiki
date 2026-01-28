@@ -8,3 +8,15 @@ Pour les soldats français et volontaires suisses de la Légion étrangère, les
 
 
 Essentiellement, les informations collectées se déclinent selon ces champs:
+
+-Nom de famille
+-Prénoms
+-Date de naissance
+-Date de mort
+-Rang
+-Régiment/unité
+-Lieu de recrutement
+-Lieu de naissance
+-Lieu de mort
+-Cause de la mort
+
