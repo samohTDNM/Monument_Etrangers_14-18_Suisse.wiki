@@ -1,6 +1,6 @@
 Chaque nom inscrit constitue une unité d’analyse correspondant à un soldat décédé au cours de la Première Guerre mondiale.
 
-Après l'établissement du corpus de monuments, la deuxième étape consiste donc à établir des correspondances entre les inscriptions et les soldats morts, référencés dans les différentes bases de données en ligne. Il convient de noter que les bases ne sont pas complètes et que ce n'est pas parce qu'un nom ne ressort pas dans l'une d'elles, que le soldat n'a pas réellement existé. Afin de s'assurer que les correspondances sont fiables, toutes les informations à disposition sont mobilisés: archives, presse (avis de décès) etc.
+Après l'établissement du corpus de monuments, la deuxième étape consiste donc à établir des correspondances entre les inscriptions et les soldats morts, référencés dans les différentes bases de données en ligne. Il convient de noter que les bases ne sont pas complètes et que ce n'est pas parce qu'un nom ne ressort pas dans l'une d'elles que le soldat n'a pas réellement existé. Afin de s'assurer que les correspondances sont fiables, l'ensemble des informations à disposition est mobilisé, notamment les archives et la presse (avis de décès).
 
 Pour les soldats italiens, les informations sont retirées de l'Albo dei Caduti Italiani della Grande Guerra (https://www.cadutigrandeguerra.it/), dont les informations sont issues de la reproduction intégrale du Livre d'or des soldats italiens tombés au combat pendant la "guerre nationale" (1915-1918), publié par le ministère de la Guerre et composé de 28 volumes.
 
