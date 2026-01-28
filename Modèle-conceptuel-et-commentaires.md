@@ -5,7 +5,7 @@ L'entité personne constitue l'unité d'analyse prosopographique. Elle se rappor
 
 * Inscription
 
-L'entité inscription constitue la position centrale du modèle puisque reliée aux monuments et aux soldats. Elle permet de conserver les formes telles qu’elles apparaissent sur les monuments (noms et prénoms bruts, statuts affichés, texte total). Plusieurs inscriptions peuvent donc être reliées à la même personne et dans plusieurs, n'avoir aucune correspondance. 
+L'entité inscription constitue la position centrale du modèle puisque reliée aux monuments et aux soldats. Elle permet de conserver les formes telles qu’elles apparaissent sur les monuments (noms et prénoms bruts, statuts affichés, texte total). Plusieurs inscriptions peuvent donc être reliées à la même personne et dans plusieurs cas, n'avoir aucune correspondance. 
 
 
 * Monument
