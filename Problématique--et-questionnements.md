@@ -3,7 +3,7 @@ La force du travail se trouve dans sa portée. En effet, le sujet se trouve au c
 
 # Questions de recherche
 `Question principale`
-Quels soldats engagés dans des armées étrangères sont commémorés en Suisse après la Première Guerre mondiale, et que révèle cette sélection sur les profils sociaux, géographiques et migratoires des communautés établies en Suisse ?
+* Quels soldats engagés dans des armées étrangères sont commémorés en Suisse après la Première Guerre mondiale, et que révèle cette sélection sur les profils sociaux, géographiques et migratoires des communautés établies en Suisse ?
 
 `Questions secondaires`
 * Quels sont les profils sociaux et géographiques des soldats étrangers commémorés en Suisse, et dans quelle mesure correspondent-ils ou divergent-ils des analyses quantitatives portant sur l’ensemble des armées auxquelles ils appartiennent ?
