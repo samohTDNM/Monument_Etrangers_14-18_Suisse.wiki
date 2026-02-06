@@ -1,5 +1,5 @@
 # Problématique
-Je finirai la problématique plus tard. 
+La force du travail se trouve dans sa portée. En effet, le sujet se trouve au croisement de plusieurs champs d'étude historique; histoire mémorielle, suisse, de la Première Guerre mondiale, de l'immigration et plus encore. 
 
 # Questions de recherche
 
