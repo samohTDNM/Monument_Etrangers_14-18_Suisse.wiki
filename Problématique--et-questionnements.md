@@ -2,6 +2,7 @@
 La force du travail se trouve dans sa portée. En effet, le sujet se trouve au croisement de plusieurs champs d'étude historique; histoire mémorielle, suisse, de la Première Guerre mondiale, de l'immigration et plus encore. 
 
 # Questions de recherche
+**Question principale**
 Quels soldats engagés dans des armées étrangères sont commémorés en Suisse après la Première Guerre mondiale, et que révèle cette sélection sur les profils sociaux, géographiques et migratoires des communautés établies en Suisse ?
 
 `Questions secondaires`
