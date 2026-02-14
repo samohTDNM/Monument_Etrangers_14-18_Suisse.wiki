@@ -1,6 +1,6 @@
 # Problématique
 La force du travail se trouve dans sa portée. En effet, le sujet se trouve au croisement de plusieurs champs d'étude historique; histoire mémorielle, suisse, de la Première Guerre mondiale, de l'immigration et plus encore.
-Il s'agit donc se questionner sur la manière dont les communautés étrangères en Suisse ont mobilisé les formes monumentales afin d'inscrire une mémoire de guerre à travers le territoire suisse. Afin de répondre à cette problématique générale, la série des questions de recherche plus précises qui suit a été élaborée.
+Il s'agit donc se questionner sur la manière dont les communautés étrangères en Suisse ont mobilisé les formes monumentales afin d'inscrire une mémoire de guerre à travers l'ensemble du territoire suisse. Afin de répondre à cette problématique générale, la série des questions de recherche plus précises qui suit a été élaborée.
 
 # Questions de recherche
 `Question principale`
