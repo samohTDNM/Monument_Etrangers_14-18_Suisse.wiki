@@ -10,7 +10,7 @@ Ces colonies, souvent structurées autour de sociétés d'assistance mutuelle af
 Dès la fin du conflit, la mémoire de ces anciens résidents suisses, tombés sur les grands champs de bataille d'Europe, se retrouve inscrite sur une multitude de monuments érigés par les différentes sociétés étrangères.
 
 La présente étude prévoit une approche quantitative au phénomène, afin de documenter son étendue ainsi que ses particularités.
-Les recherches de terrain et dans la presse de l'époque ont permis d'établir un corpus de 54 monuments, mentionnant plus de 3000 noms. 
+Les recherches de terrain et dans la presse de l'époque ont permis d'établir un corpus de 56 monuments, mentionnant plus de 3000 noms. 
 Il est tout à fait envisageable que quelques petits monuments, qui n'ont pas fait l'objet d'inaugurations annoncées dans la presse, aient été oubliés. De plus, ayant été inaugurés il y a maintenant plus de 100 ans, certains monuments ont malheureusement été perdus. 
 
 Une galerie photo des monuments photographiés se trouve sur : https://github.com/samohTDNM/Galerie_photo--Monuments_Etrangers_en_Suisse
