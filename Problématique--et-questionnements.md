@@ -1,6 +1,7 @@
 # Problématique
-La force du travail se trouve dans sa portée. En effet, le sujet se trouve au croisement de plusieurs champs d'étude historique; histoire mémorielle, suisse, de la Première Guerre mondiale, de l'immigration et plus encore.
-Il s'agit donc se questionner sur la manière dont les communautés étrangères en Suisse ont mobilisé les formes monumentales afin d'inscrire une mémoire de guerre à travers l'ensemble du territoire suisse. Afin de répondre à cette problématique générale, une série de questions de recherche plus précises  a été élaborée.
+Ce mémoire s’intéresse à la commémoration en Suisse des soldats engagés dans des armées étrangères durant la Première Guerre mondiale. Situé au croisement de l’histoire de la mémoire, de la guerre et des migrations, il examine comment les communautés étrangères établies en Suisse ont mobilisé monuments, plaques et inscriptions pour inscrire leurs morts dans l’espace public helvétique après 1918.
+
+L’objectif est d’identifier les soldats commémorés, d’analyser leurs profils sociaux et géographiques, et d’étudier ce que cette sélection révèle des communautés étrangères, de leur implantation en Suisse et de leurs pratiques mémorielles.
 
 # Questions de recherche
 `Question principale`
