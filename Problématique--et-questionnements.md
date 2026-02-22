@@ -10,10 +10,12 @@ L’objectif est d’identifier les soldats commémorés, d’analyser leurs pro
 `Questions secondaires`
 * Quels sont les profils sociaux et géographiques des soldats étrangers commémorés en Suisse, et dans quelle mesure correspondent-ils ou divergent-ils des analyses quantitatives portant sur l’ensemble des armées auxquelles ils appartiennent ?
 
-* Quelles sont les zones de concentrations des monuments et les zones couvertes ou omises en Suisse ?
+* Quelles sont les zones de concentration des monuments et les zones couvertes ou omises en Suisse ?
 
 * Quels éléments communs et quelles spécificités caractérisent les différents groupes nationaux commémorés ?
 
 * Comment les sociétés étrangères en Suisse ont-elles mobilisé les monuments, plaques et inscriptions pour inscrire leurs morts dans l’espace public helvétique ?
 
 * Que révèlent les monuments et les inscriptions commémoratives sur les trajectoires migratoires et les formes d’implantation des communautés étrangères en Suisse avant 1914 ?
+
+* Peut-on identifier des vagues d’érection ou d’inauguration des monuments, et que révèlent-elles des dynamiques mémorielles et politiques propres aux communautés étrangères en Suisse ?
