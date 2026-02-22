@@ -4,15 +4,15 @@ Il s'agit donc se questionner sur la manière dont les communautés étrangères
 
 # Questions de recherche
 `Question principale`
-* Quels soldats engagés dans des armées étrangères sont commémorés en Suisse après la Première Guerre mondiale, et que révèle cette sélection sur les profils sociaux, géographiques et migratoires des communautés établies en Suisse ?
+* Quels soldats engagés dans des armées étrangères sont commémorés en Suisse après la Première Guerre mondiale, et que révèle cette sélection sur les profils sociaux, géographiques et migratoires des communautés étrangères établies en Suisse ?
 
 `Questions secondaires`
 * Quels sont les profils sociaux et géographiques des soldats étrangers commémorés en Suisse, et dans quelle mesure correspondent-ils ou divergent-ils des analyses quantitatives portant sur l’ensemble des armées auxquelles ils appartiennent ?
 
-* Quelles sont les zones de concentrations des monuments et les zones couvertes et omises en Suisse ?
+* Quelles sont les zones de concentrations des monuments et les zones couvertes ou omises en Suisse ?
 
-* Quels éléments communs et quelles particularités caractérisent les différents groupes nationaux de soldats étrangers commémorés en Suisse ?
+* Quels éléments communs et quelles spécificités caractérisent les différents groupes nationaux commémorés ?
 
-* Comment les sociétés étrangères en Suisse ont-elles mobilisé les formes monumentales pour inscrire leurs morts dans l’espace public helvétique ?
+* Comment les sociétés étrangères en Suisse ont-elles mobilisé les monuments, plaques et inscriptions pour inscrire leurs morts dans l’espace public helvétique ?
 
 * Que révèlent les monuments et les inscriptions commémoratives sur les trajectoires migratoires et les formes d’implantation des communautés étrangères en Suisse avant 1914 ?
