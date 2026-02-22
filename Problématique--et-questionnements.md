@@ -9,6 +9,8 @@ Il s'agit donc se questionner sur la manière dont les communautés étrangères
 `Questions secondaires`
 * Quels sont les profils sociaux et géographiques des soldats étrangers commémorés en Suisse, et dans quelle mesure correspondent-ils ou divergent-ils des analyses quantitatives portant sur l’ensemble des armées auxquelles ils appartiennent ?
 
+* Quelles sont les zones de concentrations des monuments et les zones couvertes et omises en Suisse ?
+
 * Quels éléments communs et quelles particularités caractérisent les différents groupes nationaux de soldats étrangers commémorés en Suisse ?
 
 * Comment les sociétés étrangères en Suisse ont-elles mobilisé les formes monumentales pour inscrire leurs morts dans l’espace public helvétique ?
