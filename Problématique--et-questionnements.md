@@ -1,7 +1,7 @@
 # Problématique
 Ce mémoire s’intéresse à la commémoration en Suisse des soldats engagés dans des armées étrangères durant la Première Guerre mondiale, dans une perspective couvrant la période 1917–1939. Situé au croisement de l’histoire de la mémoire, de la guerre et des migrations, il examine comment les communautés étrangères établies en Suisse ont mobilisé monuments, plaques et inscriptions pour inscrire leurs morts dans l’espace public helvétique.
 
-S’appuyant sur une approche principalement quantitative et sur un corpus actuellement composé de 59 monuments, l’objectif est d’identifier les soldats commémorés, d’analyser leurs profils sociaux et géographiques, et d’étudier ce que cette sélection révèle des communautés étrangères, de leur implantation en Suisse et de leurs pratiques mémorielles.
+S’appuyant sur une approche principalement quantitative et sur un corpus actuellement composé de 60 monuments, l’objectif est d’identifier les soldats commémorés, d’analyser leurs profils sociaux et géographiques, et d’étudier ce que cette sélection révèle des communautés étrangères, de leur implantation en Suisse et de leurs pratiques mémorielles.
 
 # Questions de recherche
 `Question principale`
